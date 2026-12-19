@@ -10,3 +10,7 @@ dist
 sw.*
 .env
 .output
+.data
+.vercel
+.nitro
+.cache

@@ -1,4 +1,17 @@
 export default defineNuxtConfig({
-  extends: "@nuxt-themes/docus",
-  plugins: [{ src: "~/plugins/vercel.ts", mode: "client" }],
+  extends: ['docus'],
+  site: {
+    name: 'Entromatica',
+    url: 'https://www.entromatica.com',
+  },
+  content: {
+    build: {
+      markdown: {
+        highlight: {
+          // Added to the languages Docus already loads
+          langs: ['rust', 'toml'],
+        },
+      },
+    },
+  },
 })

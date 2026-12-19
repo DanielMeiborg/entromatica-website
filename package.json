@@ -1,27 +1,30 @@
 {
-  "name": "docus-starter",
-  "version": "0.1.0",
+  "name": "entromatica-website",
+  "version": "0.2.0",
   "private": true,
+  "type": "module",
+  "description": "A library for constructing, simulating and analyzing markov chains.",
   "scripts": {
-    "dev": "nuxi dev",
-    "build": "nuxi build",
-    "generate": "nuxi generate",
-    "preview": "nuxi preview",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
     "lint": "eslint ."
   },
-  "devDependencies": {
-    "@nuxt-themes/docus": "^1.11.1",
-    "@nuxt/eslint-config": "^0.1.1",
-    "eslint": "^8.40.0",
-    "nuxt": "^3.21.0"
-  },
   "dependencies": {
-    "@nuxtjs/tailwindcss": "^6.6.8",
-    "@vercel/analytics": "^1.0.1"
+    "@vercel/analytics": "^1.0.1",
+    "docus": "^5.15.1",
+    "nuxt": "^4.7.1"
+  },
+  "devDependencies": {
+    "@nuxt/eslint-config": "^0.1.1",
+    "eslint": "^8.40.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
   },
   "resolutions": {
     "tar": "^8.0.2",
-    "**/pinceau/nanoid": "^5.1.11",
-    "@nuxtjs/mdc": "^0.22.1"
+    "**/readdir-glob/minimatch": "^11.0.8"
   }
 }
