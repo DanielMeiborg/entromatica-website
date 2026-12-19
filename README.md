@@ -1,18 +1,10 @@
-# Docus Starter
+# Entromatica website
 
-Starter template for [Docus](https://docus.dev).
+Documentation site for [Entromatica](https://github.com/DanielMeiborg/entromatica), built with [Docus](https://docus.dev) (Nuxt 4, Nuxt UI, Nuxt Content). Deployed on Vercel.
 
-## Clone
-
-Clone the repository (using `nuxi`):
-
-```bash
-npx nuxi init -t themes/docus
-```
+Requires Node.js 22.5 or newer (Nuxt Content uses the built-in `node:sqlite`).
 
 ## Setup
-
-Install dependencies:
 
 ```bash
 yarn install
@@ -24,34 +16,11 @@ yarn install
 yarn dev
 ```
 
-## Edge Side Rendering
-
-Can be deployed to Vercel Functions, Netlify Functions, AWS, and most Node-compatible environments.
-
-Look at all the available presets [here](https://v3.nuxtjs.org/guide/deploy/presets).
+## Build
 
 ```bash
-yarn build
+yarn build      # server build (what Vercel runs)
+yarn generate   # fully static build in .output/public
 ```
 
-## Static Generation
-
-Use the `generate` command to build your application.
-
-The HTML files will be generated in the .output/public directory and ready to be deployed to any static compatible hosting.
-
-```bash
-yarn generate
-```
-
-## Preview build
-
-You might want to preview the result of your build locally, to do so, run the following command:
-
-```bash
-yarn preview
-```
-
----
-
-For a detailed explanation of how things work, check out [Docus](https://docus.dev).
+Pages live in `content/` (Markdown with MDC components, see the [Docus docs](https://docus.dev)); site settings are in `app/app.config.ts`.
